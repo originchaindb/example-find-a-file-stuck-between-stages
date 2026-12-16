@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A",
+    "uploaded": 1,
+    "encoded": 1,
+    "released": 1
+  },
+  {
+    "id": "B",
+    "uploaded": 1,
+    "encoded": 0,
+    "released": 0
+  },
+  {
+    "id": "C",
+    "uploaded": 1,
+    "encoded": 0,
+    "released": 1
+  },
+  {
+    "id": "D",
+    "uploaded": 1,
+    "encoded": 1,
+    "released": 0
+  }
+]
