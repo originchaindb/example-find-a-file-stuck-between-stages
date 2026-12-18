@@ -1,6 +1,6 @@
 # Find a file stuck between stages
 
-**Media transcoding** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3905) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-file-stuck-between-stages)
+**Media transcoding** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3905)
 
 **Which video skipped an essential step?** A video pipeline records upload, conversion and release. A waiting job is ordinary. A released job with no conversion record needs attention.
 
